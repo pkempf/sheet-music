@@ -37,7 +37,7 @@ tripletNoBracket =
   subtitle = \markup \normal-text \italic \normalsize \concat {
     \center-column { \fromproperty #'header:dedicatedTo }
   }
-  poet = \markup \normal-text \normalsize \concat { \column { "Lyrics: Kim Gannon & Buck Ram " "Music: Walter Kent " }}
+  poet = \markup \normal-text \normalsize \concat { \column { "Lyrics by Kim Gannon & Buck Ram " "Music by Walter Kent " }}
   copyright = ""
 
   tagline = ##f
@@ -47,6 +47,7 @@ tripletNoBracket =
 }
 #(set-global-staff-size 19)
 \paper {
+  system-system-spacing.padding = #8
   paper-width = 21.59\cm
   paper-height = 27.94\cm
   top-margin = 0.94\cm
@@ -72,11 +73,12 @@ tripletNoBracket =
     \Staff
     printKeyCancellation = ##f
     \override VerticalAxisGroup.staff-staff-spacing.basic-distance = #16
+    \override BreathingSign.text = \markup { \musicglyph "scripts.caesura.straight" }
   }
   \context {
     \Score
     autoBeaming = ##f
-    \consists #(bars-per-line-engraver '(3))
+    \consists #(bars-per-line-engraver '(4))
   }
   \context {
     \Lyrics
@@ -89,11 +91,13 @@ TenorNotes = \relative c' {
   \clef "treble" \numericTimeSignature \time 4/4 \key e \major \tweak direction #UP 
   \tempo \markup \normal-text \concat { \normal-text \smaller { \fontsize #-2 \rhythm { 4 } 
   \char ##x2009 = \char ##x2009 60 } } 
-  b''4. b8 b8( a4) ais8 | a?4 a4~ a4 gis4( | g4.) g8 g4. g8 | a2( b4.) r8 |
-  a4. a8 e4. fis8 | b2 b4 r8 b8 | a4 a4 gis a4 | cis8( e,8 cis8 b8 ais4) r4 |
-  fis'4 e4 cis4 e4 | r8 gis8( fis8 e8) r8 e8( d4) | r8 a8( c8 a8 g2) | 
-
-
+  b''4. b8 b8( a4) ais8 | a?4 a4~ a4 gis4( | g4.) g8 g4. g8 | a2( b2) \breathe |
+  a4. a8 \once \override NoteColumn.force-hshift = #0.8 e4.^\markup \small "x" fis8 | 
+  b2 b4. \breathe b8 | a4 a4 gis a4 | 
+  cis8^\markup \italic "rit." [( e,8^\markup \small "x" cis8^\markup \small "x" b8^\markup \small "x" ] ais4\fermata^\markup \small "x") r4 |
+  fis'4^\markup \italic "freely" e4 cis4 e4 | r8^\markup \italic "in tempo, slower" gis8[( fis8 e8)] r8 e8( d4) | 
+  r8 a8[( c8 a8] g2\fermata) | 
+  \fine
 }
 
 TenorLyricChunkOne = \lyricmode {
@@ -101,24 +105,25 @@ TenorLyricChunkOne = \lyricmode {
 
 LeadNotes = \relative c' {
   \clef "treble" \numericTimeSignature \time 4/4 \key e \major
-  e'4. dis8 fis4. e8 | b4 b4~ b4 cis4~ | cis4. b8 d4. cis8 | fis2.. r8 |
-  fis4. e8 g8( fis4) e8 | g2 g4 r8 cis,8 | fis4 g4 e4 fis4 | g4( e2) r4 |
-  e4 cis4 b4 c4 | r8 e8( d8 cis8) r8 c8( b8 a8) | r8 e4( c8 b2)
-
+  e'4. dis8 fis4. e8 | b4 b4~ b4 cis4~ | cis4. b8 d4. cis8 | fis1 \breathe |
+  fis4. e8 \once \slurUp g8( fis4) e8 | g2 g4. \breathe cis,8 | fis4 g4 e4 fis4 | g4( e2) r4 |
+  e4 cis4 b4 c4 | r8 e8[( d8 cis8)] r8 c8[( b8 a8)] | r8^\markup \italic "rit."  e4( c8 b2)
+  \fine
 }
 
 LeadLyricChunkOne = \lyricmode {
-  Christ -- mas Eve will find me __ _ where __ _ the love -- light gleams
+  Christ -- mas Eve will find me __ _ where __ _ the love -- light gleams;
   I'll be home __ _ for Christ -- mas, if on -- ly in my dreams __ _
   on -- ly in my hoo __ _ _ hoo __ _ _  hoo __ _ _ _
 }
 
 BaritoneNotes = \relative c' {
   \clef "bass" \numericTimeSignature \time 4/4 \key e \major
-  b4. b8 cis4( c8) c8 | e4 dis4 ~ dis4 dis4( | b4.) cis8 b4. b8 | cis2.. r8 |
-  c4. c8 cis4. cis8 | e2 f4 r8 f8 | cis4 cis4 c4 d4 | e8( cis8 ais8 gis8~ gis4) r4 |
-  a4 a4 a4 a4 | r8 b4( a8) r8 a8(gis8 fis8) | r8 c8( a8 fis8 e2) |
-
+  b4. b8 cis4( c8) c8 | e4 dis4 ~ dis4 dis4( | b4.) cis8 b4. b8 | cis1 \breathe |
+  c4. c8 cis4. cis8 | e2 f4. \breathe f8 | cis4 cis4 c4 d4 | e8[( cis8 ais8 gis8]~ gis4) r4 |
+  a4 a4 a4 a4 | r8 b4( a8) r8 a8[(gis8 fis8)] | 
+  r8 c8[^\markup \small "x"( a8^\markup \small "x" fis8^\markup \small "x"] e2\fermata^\markup \small "x") |
+  \fine
 }
 
 BariLyricChunkOne = \lyricmode {
@@ -126,14 +131,15 @@ BariLyricChunkOne = \lyricmode {
 
 BassNotes = \relative c {
   \clef "bass" \numericTimeSignature \time 4/4 \key e \major
-  e4. e8 g4. g8 | fis4 fis4( f4) f4( | e4.) e8 a,4. a8 | d2( dis4.) r8 |
-  e4. a8 ais4. ais8 | b4( d4) cis4 r8 gis8 | fis4 fis4 a4 c4 | 
-  ais4( gis8 cis,8~ <cis \parenthesize fis,>4) r8 cis8 |
+  e4. e8 g4. g8 | fis4 fis4( f4) f4( | e4.) e8 a,4. a8 | d2( dis2) \breathe |
+  e4. a8 ais4. ais8 | b4( d4) cis4. \breathe gis8 | fis4 fis4 a4 c4 | 
+  ais4( gis8 cis,8~ <\tweak NoteHead.font-size #(magnification->font-size 0.7) cis fis,>4\fermata) r8 cis8 |
   fis4 gis4 e4 fis4 | e1 ~ | e1 |
+  \fine
 }
 
 BassLyricChunkOne = \lyricmode {
-  \skip20 If
+  \repeat unfold 30 \skip1 If on -- ly in my dreams __ _
 }
 
 
