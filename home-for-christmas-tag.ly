@@ -30,21 +30,20 @@ tripletNoBracket =
 
 
 \header {
-  title = "Barbershop Template"
+  title = "I'll Be Home for Christmas (Tag)"
   composer = \markup \normal-text \normalsize \concat { 
-    \center-column { "arr. Peter Kempf " \vspace #1 }
+    \center-column { "arr. Rasmus Krigström " \vspace #1 }
   }
-  subtitle = \markup \normal-text \normalsize \concat {
-    \center-column { \fromproperty #'header:dedicatedTo 
-    \concat { "rev " \fromproperty #'header:updated " (v" \fromproperty #'header:version ")"}}
+  subtitle = \markup \normal-text \italic \normalsize \concat {
+    \center-column { \fromproperty #'header:dedicatedTo }
   }
-  poet = \markup \normal-text \normalsize \concat { "By Songwriter(s) " }
-  copyright = \markup \normal-text \normalsize \fontsize #-1.705
-  "Copyright © YYYY SOME BUSINESSES PROBABLY"
+  poet = \markup \normal-text \normalsize \concat { \column { "Lyrics: Kim Gannon & Buck Ram " "Music: Walter Kent " }}
+  copyright = ""
+
   tagline = ##f
   version = "1.00"
   updated = "YYYY-MM-DD"
-  dedicatedTo = "for Somebody, in Month of Year"
+  dedicatedTo = "as sung by Ringmasters on 'Ringmasters III'"
 }
 #(set-global-staff-size 19)
 \paper {
@@ -87,44 +86,54 @@ tripletNoBracket =
   }
 }
 TenorNotes = \relative c' {
-  \clef "treble" \numericTimeSignature \time 4/4 \key c \major \tweak direction #UP 
+  \clef "treble" \numericTimeSignature \time 4/4 \key e \major \tweak direction #UP 
   \tempo \markup \normal-text \concat { \normal-text \smaller { \fontsize #-2 \rhythm { 4 } 
-  \char ##x2009 = \char ##x2009 100 } } c'4 r2. | 
+  \char ##x2009 = \char ##x2009 60 } } 
+  b''4. b8 b8( a4) ais8 | a?4 a4~ a4 gis4( | g4.) g8 g4. g8 | a2( b4.) r8 |
+  a4. a8 e4. fis8 | b2 b4 r8 b8 | a4 a4 gis a4 | cis8( e,8 cis8 b8 ais4) r4 |
+  fis'4 e4 cis4 e4 | r8 gis8( fis8 e8) r8 e8( d4) | r8 a8( c8 a8 g2) | 
 
 
 }
 
 TenorLyricChunkOne = \lyricmode {
-  doot
 }
 
 LeadNotes = \relative c' {
-  \clef "treble" \numericTimeSignature \time 4/4 \key c \major
-  e4 r2. |
+  \clef "treble" \numericTimeSignature \time 4/4 \key e \major
+  e'4. dis8 fis4. e8 | b4 b4~ b4 cis4~ | cis4. b8 d4. cis8 | fis2.. r8 |
+  fis4. e8 g8( fis4) e8 | g2 g4 r8 cis,8 | fis4 g4 e4 fis4 | g4( e2) r4 |
+  e4 cis4 b4 c4 | r8 e8( d8 cis8) r8 c8( b8 a8) | r8 e4( c8 b2)
 
 }
 
 LeadLyricChunkOne = \lyricmode {
-  doot
+  Christ -- mas Eve will find me __ _ where __ _ the love -- light gleams
+  I'll be home __ _ for Christ -- mas, if on -- ly in my dreams __ _
+  on -- ly in my hoo __ _ _ hoo __ _ _  hoo __ _ _ _
 }
 
 BaritoneNotes = \relative c' {
-  \clef "bass" \numericTimeSignature \time 4/4 \key c \major
-  g4 r2. |
+  \clef "bass" \numericTimeSignature \time 4/4 \key e \major
+  b4. b8 cis4( c8) c8 | e4 dis4 ~ dis4 dis4( | b4.) cis8 b4. b8 | cis2.. r8 |
+  c4. c8 cis4. cis8 | e2 f4 r8 f8 | cis4 cis4 c4 d4 | e8( cis8 ais8 gis8~ gis4) r4 |
+  a4 a4 a4 a4 | r8 b4( a8) r8 a8(gis8 fis8) | r8 c8( a8 fis8 e2) |
 
 }
 
 BariLyricChunkOne = \lyricmode {
-  doot
 }
 
 BassNotes = \relative c {
-  \clef "bass" \numericTimeSignature \time 4/4 \key c \major
-  c4 r2. |
+  \clef "bass" \numericTimeSignature \time 4/4 \key e \major
+  e4. e8 g4. g8 | fis4 fis4( f4) f4( | e4.) e8 a,4. a8 | d2( dis4.) r8 |
+  e4. a8 ais4. ais8 | b4( d4) cis4 r8 gis8 | fis4 fis4 a4 c4 | 
+  ais4( gis8 cis,8~ <cis \parenthesize fis,>4) r8 cis8 |
+  fis4 gis4 e4 fis4 | e1 ~ | e1 |
 }
 
 BassLyricChunkOne = \lyricmode {
-  doot
+  \skip20 If
 }
 
 
