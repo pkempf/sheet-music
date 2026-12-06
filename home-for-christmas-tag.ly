@@ -95,7 +95,7 @@ TenorNotes = \relative c' {
   a4. a8 \once \override NoteColumn.force-hshift = #0.8 e4.^\markup \small "x" fis8 | 
   b2 b4. \breathe b8 | a4 a4 gis a4 | 
   cis8^\markup \italic "rit." [( e,8^\markup \small "x" cis8^\markup \small "x" b8^\markup \small "x" ] ais4\fermata^\markup \small "x") r4 |
-  fis'4^\markup \italic "freely" e4 cis4 e4 | r8^\markup \italic "in tempo, slower" gis8[( fis8 e8)] r8 e8( d4) | 
+  fis'4^\markup \italic "freely" e4 cis4 e4 | r8^\markup \italic "in tempo, slower" gis8[( fis8 e8)] r8 e8( d!4) | 
   r8 a8[( c8 a8] g2\fermata) | 
   \fine
 }
