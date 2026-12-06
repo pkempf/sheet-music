@@ -73,7 +73,6 @@ tripletNoBracket =
     \Staff
     printKeyCancellation = ##f
     \override VerticalAxisGroup.staff-staff-spacing.basic-distance = #16
-    \override BreathingSign.text = \markup { \musicglyph "scripts.caesura.straight" }
   }
   \context {
     \Score
