@@ -105,8 +105,8 @@ TenorLyricChunkOne = \lyricmode {
 LeadNotes = \relative c' {
   \clef "treble" \numericTimeSignature \time 4/4 \key e \major
   e'4. dis8 fis4. e8 | b4 b4~ b4 cis4~ | cis4. b8 d4. cis8 | fis1 \breathe |
-  fis4. e8 \once \slurUp g8( fis4) e8 | gis2 gis4. \breathe cis,8 | fis4 g4 e4 fis4 | g4( e2) r4 |
-  e4 cis4 b4 c4 | r8 e8[( d8 cis8)] r8 c8[( b8 a8)] | r8^\markup \italic "rit."  e4( c8 b2)
+  fis4. e8 \once \slurUp g8( fis4) e8 | gis?2 gis4. \breathe cis,8 | fis4 g4 e4 fis4 | g4( e2) r4 |
+  e4 cis4 b4 c4 | r8 e8[( d8 cis?8)] r8 c8[( b8 a8)] | r8^\markup \italic "rit."  e4( c8 b2)
   \fine
 }
 
@@ -120,7 +120,7 @@ BaritoneNotes = \relative c' {
   \clef "bass" \numericTimeSignature \time 4/4 \key e \major
   b4. b8 cis4( c8) c8 | e4 dis4 ~ dis4 dis4( | b4.) cis8 b4. b8 | cis1 \breathe |
   c4. c8 cis4. cis8 | e2 f4. \breathe f8 | cis4 cis4 c4 dis4 | e8[( cis8 ais!8 gis8]~ gis4) r4 |
-  a4 a4 a4 a4 | r8 b4( a8) r8 a8[(gis8 fis8)] | 
+  a?4 a4 a4 a4 | r8 b4( a8) r8 a8[(gis8 fis8)] | 
   r8 c8[^\markup \small "x"( a8^\markup \small "x" fis8^\markup \small "x"] e2\fermata^\markup \small "x") |
   \fine
 }
