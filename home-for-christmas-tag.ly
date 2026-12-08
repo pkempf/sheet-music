@@ -105,7 +105,7 @@ TenorLyricChunkOne = \lyricmode {
 LeadNotes = \relative c' {
   \clef "treble" \numericTimeSignature \time 4/4 \key e \major
   e'4. dis8 fis4. e8 | b4 b4~ b4 cis4~ | cis4. b8 d4. cis8 | fis1 \breathe |
-  fis4. e8 \once \slurUp g8( fis4) e8 | gis?2 gis4. \breathe cis,8 | fis4 g4 e4 fis4 | g4( e2) r4 |
+  fis4. e8 \once \slurUp g8( fis4) e8 | gis?2 gis4. \breathe cis,8 | fis4 gis4 e4 fis4 | gis4( e2) r4 |
   e4 cis4 b4 c4 | r8 e8[( d8 cis?8)] r8 c8[( b8 a8)] | r8^\markup \italic "rit."  e4( c8 b2)
   \fine
 }
