@@ -95,7 +95,7 @@ TenorNotes = \relative c' {
   b2 b4. \breathe b8 | a4 a4 gis a4 | 
   cis8^\markup \italic "rit." [( e,8^\markup \small "x" cis8^\markup \small "x" b8^\markup \small "x" ] ais4\fermata^\markup \small "x") r4 |
   fis'4^\markup \italic "freely" e4 cis4 e4 | r8^\markup \italic "in tempo, slower" gis8[( fis8 e8)] r8 e8( d!4) | 
-  r8 a8[( c8 a8] g2\fermata) | 
+  r8 a8[( c8 a8] gis2\fermata) | 
   \fine
 }
 
@@ -214,5 +214,5 @@ BassLyricChunkOne = \lyricmode {
     }
   }
   % To create MIDI output, uncomment the following line:
-  % \midi { \tempo 4 = 100 }
+  \midi { \tempo 4 = 60 }
 }
