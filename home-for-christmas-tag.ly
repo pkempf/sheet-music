@@ -90,7 +90,7 @@ TenorNotes = \relative c' {
   \clef "treble" \numericTimeSignature \time 4/4 \key e \major \tweak direction #UP 
   \tempo \markup \normal-text \concat { \normal-text \smaller { \fontsize #-2 \rhythm { 4 } 
   \char ##x2009 = \char ##x2009 60 } } 
-  b''4. b8 b8( a4) ais8 | a?4 a4~ a4 gis4( | g4.) g8 g4. g8 | a2( b2) \breathe |
+  gis''4. gis8 b8( a4) ais8 | a?4 a4~ a4 gis4( | g4.) g8 g4. g8 | a2( b2) \breathe |
   a4. a8 \once \override NoteColumn.force-hshift = #0.8 e4.^\markup \small "x" fis8 | 
   b2 b4. \breathe b8 | a4 a4 gis a4 | 
   cis8^\markup \italic "rit." [( e,8^\markup \small "x" cis8^\markup \small "x" b8^\markup \small "x" ] ais4\fermata^\markup \small "x") r4 |
